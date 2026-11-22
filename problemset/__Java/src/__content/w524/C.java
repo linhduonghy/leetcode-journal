@@ -1,4 +1,4 @@
-package __content._weeklycontest_524;
+package __content.w524;
 
 import java.util.*;
 

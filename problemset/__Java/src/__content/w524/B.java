@@ -1,4 +1,4 @@
-package __content._weeklycontest_524;
+package __content.w524;
 public class B {
 
     public int[] lastVisitedCell(char[][] grid) {
